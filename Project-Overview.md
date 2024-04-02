@@ -10,3 +10,25 @@ Economic Empowerment: By providing Palestinian artisans with a platform to showc
 Community Building: The platform serves as a hub where artisans, enthusiasts, and supporters of Palestinian crafts can come together to share ideas, collaborate on projects, and form meaningful connections.
 Education and Learning: Through curated courses and educational resources, the platform seeks to educate users about Palestinian crafts, techniques, and cultural significance, empowering them to appreciate and engage with these traditions on a deeper level.
 
+
+# Architecture Overview
+Model-View-Controller (MVC) Architecture
+The Palestinian Crafts Platform is built on the Model-View-Controller (MVC) architectural pattern, a widely adopted design pattern for developing web applications.
+
+Project Structure:
+Model: Contains JavaScript modules defining the data schema, business logic, and database interactions.
+Controller: Houses JavaScript modules defining route handlers and business logic for handling HTTP requests.
+Router: Defines the application's URL routing logic, mapping incoming requests to the appropriate controller methods.
+Middleware: Contains middleware functions that intercept and process incoming HTTP requests before they reach the route handlers.
+Config: Stores configuration settings and environment variables used throughout the application.
+
+
+Motivation for Using MVC:
+Organized Codebase: MVC provides a structured and organized approach to development, making it easier for developers to navigate and understand the codebase.
+
+Scalability: The modular nature of MVC allows for easy scaling of the application, enabling developers to add new features or modify existing ones without disrupting other parts of the system.
+
+Community Support: MVC is a well-established architectural pattern with extensive community support, numerous resources, and robust frameworks and libraries available for implementation.
+
+Suitability: MVC offers a structured approach to software development, dividing responsibilities into separate components that can be managed and maintained independently. This modular design aligns well with the multifaceted nature of our project, allowing us to effectively manage complex interactions between users, data, and interfaces.
+
