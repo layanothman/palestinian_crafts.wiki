@@ -15,7 +15,7 @@ Education and Learning: Through curated courses and educational resources, the p
 Model-View-Controller (MVC) Architecture
 The Palestinian Crafts Platform is built on the Model-View-Controller (MVC) architectural pattern, a widely adopted design pattern for developing web applications.
 
-Project Structure:
+### Project Structure:
 Model: Contains JavaScript modules defining the data schema, business logic, and database interactions.
 Controller: Houses JavaScript modules defining route handlers and business logic for handling HTTP requests.
 Router: Defines the application's URL routing logic, mapping incoming requests to the appropriate controller methods.
@@ -23,7 +23,7 @@ Middleware: Contains middleware functions that intercept and process incoming HT
 Config: Stores configuration settings and environment variables used throughout the application.
 
 
-Motivation for Using MVC:
+### Motivation for Using MVC:
 Organized Codebase: MVC provides a structured and organized approach to development, making it easier for developers to navigate and understand the codebase.
 
 Scalability: The modular nature of MVC allows for easy scaling of the application, enabling developers to add new features or modify existing ones without disrupting other parts of the system.
