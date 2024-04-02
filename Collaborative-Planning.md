@@ -12,3 +12,8 @@
 * Educational Courses
 
 * Integration with YouTube API
+
+# Integrated Communication Tools (Chat system)
+It provides endpoints to manage user interactions, allowing users to:
+
+Retrieve users sharing specific locations or interests. Initiate chats by sending messages between users.
