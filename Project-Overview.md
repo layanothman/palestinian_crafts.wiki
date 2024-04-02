@@ -17,9 +17,13 @@ The Palestinian Crafts Platform is built on the Model-View-Controller (MVC) arch
 
 ### Project Structure:
 Model: Contains JavaScript modules defining the data schema, business logic, and database interactions.
+
 Controller: Houses JavaScript modules defining route handlers and business logic for handling HTTP requests.
+
 Router: Defines the application's URL routing logic, mapping incoming requests to the appropriate controller methods.
+
 Middleware: Contains middleware functions that intercept and process incoming HTTP requests before they reach the route handlers.
+
 Config: Stores configuration settings and environment variables used throughout the application.
 
 
