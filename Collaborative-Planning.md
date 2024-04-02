@@ -5,7 +5,7 @@
 
 * Integrated Communication Tools
 
-* Project Planning Features
+* Project Planning 
 
 * Event Management
 
@@ -17,3 +17,8 @@
 It provides endpoints to manage user interactions, allowing users to:
 
 Retrieve users sharing specific locations or interests. Initiate chats by sending messages between users.
+
+# Project Planning 
+Our platform offers robust project planning tools, allowing craftsmen to initiate, organize, and manage projects effectively. Team members can be invited, tasks assigned, deadlines set, and progress tracked, ensuring streamlined project execution.
+
+
