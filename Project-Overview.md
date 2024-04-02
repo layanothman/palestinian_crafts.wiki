@@ -36,3 +36,18 @@ Community Support: MVC is a well-established architectural pattern with extensiv
 
 Suitability: MVC offers a structured approach to software development, dividing responsibilities into separate components that can be managed and maintained independently. This modular design aligns well with the multifaceted nature of our project, allowing us to effectively manage complex interactions between users, data, and interfaces.
 
+# Technology Stack
+Our project leverages modern technologies to deliver a robust and scalable solution:
+
+Node.js and Express.js: We utilize Node.js along with the Express.js framework for server-side development, enabling us to build fast and scalable web applications.
+
+MySQL: MySQL serves as our relational database management system (RDBMS), providing robust data storage and management capabilities. It enables efficient handling of structured data and supports complex queries and transactions.
+
+Axios: Axios is a promise-based HTTP client used for making requests to external APIs, facilitating seamless communication with remote servers.
+
+Postman: Postman serves as our primary tool for API testing and development, offering a user-friendly interface for sending HTTP requests, inspecting responses, and debugging APIs.
+
+Visual Studio: Visual Studio is our chosen integrated development environment (IDE) for writing and managing our Node.js application code. It offers a comprehensive set of features for code editing, debugging, and project management, enhancing our development workflow.
+
+XAMPP (Optional): XAMPP is utilized as our local development environment, providing Apache, MySQL, and PHP services. It streamlines the setup of our development environment and enables us to work with a complete stack locally.
+
