@@ -3,7 +3,7 @@
 
 The Palestinian Crafts Platform is more than just an online marketplace — it's a vibrant community dedicated to celebrating Palestinian heritage, fostering connections between artisans and customers, and promoting the rich tradition of Palestinian crafts.
 
-Project Goals:
+### Project Goals:
 
 Preservation of Heritage: At its core, the Palestinian Crafts Platform is committed to preserving and promoting traditional Palestinian crafts, ensuring that these valuable cultural treasures are passed down to future generations.
 Economic Empowerment: By providing Palestinian artisans with a platform to showcase and sell their products, the platform aims to empower artisans economically and contribute to sustainable livelihoods.
