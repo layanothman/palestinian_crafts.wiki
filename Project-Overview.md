@@ -1,5 +1,4 @@
-# Palestinian Crafts Platform: 
-## Celebrating Tradition, Building Community
+# Palestinian Crafts Platform:  ## Celebrating Tradition, Building Community
 
 The Palestinian Crafts Platform is more than just an online marketplace — it's a vibrant community dedicated to celebrating Palestinian heritage, fostering connections between artisans and customers, and promoting the rich tradition of Palestinian crafts.
 
