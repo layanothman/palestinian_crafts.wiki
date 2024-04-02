@@ -22,57 +22,57 @@ Retrieve users sharing specific locations or interests. Initiate chats by sendin
 
 Our platform offers robust project planning tools, allowing craftsmen to initiate, organize, and manage projects effectively. Team members can be invited, tasks assigned, deadlines set, and progress tracked, ensuring streamlined project execution.
 ### Functions:
-**Create Project**
+* **Create Project**
 
-Craftsmen can initiate new crafting projects, outlining project details, objectives, requirements, and timelines.
+ Craftsmen can initiate new crafting projects, outlining project details, objectives, requirements, and timelines.
 
-Method: POST
+ Method: POST
 
-`http://localhost:3004/addProduct`
+ `http://localhost:3004/addProduct`
 
-**Edit Project**
+* **Edit Project**
 
-Craftsmen can modify the details of existing projects, including updating project descriptions, adjusting timelines, adding or removing collaborators, and revising project objectives.
+ Craftsmen can modify the details of existing projects, including updating project descriptions, adjusting timelines, adding or removing collaborators, and revising project objectives.
 
-Method: PUT
+ Method: PUT
 
-`http://localhost:3004/updateProject`
+ `http://localhost:3004/updateProject`
 
-**Delete Project**
+* **Delete Project**
 
-Craftsmen can remove projects from the platform that are no longer active or relevant.
+ Craftsmen can remove projects from the platform that are no longer active or relevant.
 
-Method: DELETE
+ Method: DELETE
 
-`http://localhost:3004/deleteProject`
+ `http://localhost:3004/deleteProject`
 
-**List Projects**
+* **List Projects**
 
-Customers can explore a curated list of available crafting projects on the platform, categorized by craft type, skill level, and project status.
+ Customers can explore a curated list of available crafting projects on the platform, categorized by craft type, skill level, and project status.
 
-Method: GET
+ Method: GET
 
-`http://localhost:3004/project`
+ `http://localhost:3004/project`
 
-**Search for Projects**
+* **Search for Projects**
 
-Customers can search for specific projects based on keywords, such as project name or craftsman name.
+ Customers can search for specific projects based on keywords, such as project name or craftsman name.
 
-Method: GET
+ Method: GET
 
-`http://localhost:3004/project/search?searchType=projectOwner&searchTerm=Deema Hamoudeh`
+ `http://localhost:3004/project/search?searchType=projectOwner&searchTerm=Deema Hamoudeh`
 
-`http://localhost:3004/project/search?searchType=projectName&searchTerm=embroidery`
+ `http://localhost:3004/project/search?searchType=projectName&searchTerm=embroidery`
 
-**Filter Projects**
+* **Filter Projects**
 
-Customers can filter the list of projects based on various criteria, including craft, type, material, group size, and status.
+ Customers can filter the list of projects based on various criteria, including craft, type, material, group size, and status.
 
-Method: GET
+ Method: GET
 
-`http://localhost:3004/project/filter?group_size=10`
-`http://localhost:3004/project/filter?type=fabric`
-`http://localhost:3004/project/filter?crafts=embroidery`
+ `http://localhost:3004/project/filter?group_size=10`
+ `http://localhost:3004/project/filter?type=fabric`
+ `http://localhost:3004/project/filter?crafts=embroidery`
 
 # Event Management
 
@@ -91,7 +91,7 @@ Curated educational courses cover a wide range of crafting topics, catering to d
 
 ### Functions:
 
-**Create Course:**
+* **Create Course:**
 
 Allows craftsmen to create new courses on the platform.
 
@@ -101,7 +101,7 @@ Method: POST
 
 `http://localhost:3004/addCourse`
 
-**Edit Course:**
+* **Edit Course:**
 
  Enables craftsmen to modify existing courses.
 
@@ -111,7 +111,7 @@ Method: PUT
 
 `http://localhost:3004/updateCourse`
 
-**Delete Course:**
+* **Delete Course:**
 
  Allows craftsmen to remove courses from the platform.
 
@@ -123,7 +123,7 @@ Method: DELETE
 
 `http://localhost:3004/deleteCourse`
 
-**List Courses:**
+* **List Courses:**
 
 Displays a list of available courses on the platform.
 
@@ -139,7 +139,7 @@ Enhancing the learning journey, our platform integrates with the YouTube API, gr
 
 ### Functions: 
 
-**Search for Videos by Keywords:**
+* **Search for Videos by Keywords:**
 
 Searches YouTube for videos matching the specified keywords.
 
@@ -147,7 +147,7 @@ Method: GET
 
 `http://localhost:3004/searchVideos/embroidery`
 
-**Find Video by ID:**
+* **Find Video by ID:**
 
 Retrieves details about a specific video on YouTube based on its unique ID
 
