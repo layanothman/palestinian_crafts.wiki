@@ -3,12 +3,12 @@
 
 ### Methods of Collaboration:
 
-* **Integrated Communication Tools**
+* Integrated Communication Tools
 
-* **Project Planning Features**
+* Project Planning Features
 
-* **Event Management**
+* Event Management
 
-* **Educational Courses**
+* Educational Courses
 
-* **Integration with YouTube API**
+* Integration with YouTube API
