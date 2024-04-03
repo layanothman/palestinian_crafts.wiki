@@ -29,7 +29,7 @@ Router: Defines the application's URL routing logic, mapping incoming requests t
 Middleware: Contains middleware functions that intercept and process incoming HTTP requests before they reach the route handlers.
 
 Config: Stores configuration settings and environment variables used throughout the application.
-![]("D:\Downloads\WhatsApp Image 2024-04-03 at 12.31.19 AM.jpeg")
+
 
 
 ### Motivation for Using MVC:
