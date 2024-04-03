@@ -3,16 +3,25 @@ The "Showcase and Sharing" feature serves as a central hub where users can explo
 ### Function:
 
 **Project Showcase:**
+
  Displays a curated list of craft projects created by craftsmen on the platform. Users can explore projects, view details, and engage with project creators.
+
 Method: GET
+
 `http://localhost:3004/project`
 
 **Course Showcase:**
+
 Highlights educational courses offered by craftsmen on various crafting topics. Users can discover courses, enroll in them, and access course materials.
+
 Method: GET
+
 `http://localhost:3004/course`
 
 **Product Showcase:**
+
 Presents a catalog of artisanal products available for purchase on the platform. Users can browse products, view details, and make purchases.
+
 Method: GET
+
 `http://localhost:3004/product`
