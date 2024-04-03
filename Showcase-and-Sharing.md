@@ -7,10 +7,6 @@ The "Showcase and Sharing" feature serves as a central hub where users can explo
 Method: GET
 `http://localhost:3004/project`
 
-**Event Showcase:**
-Showcases upcoming and past events hosted by craftsmen on the platform. Users can browse event listings, register for upcoming events, and access event resources.
-Method: GET
-
 **Course Showcase:**
 Highlights educational courses offered by craftsmen on various crafting topics. Users can discover courses, enroll in them, and access course materials.
 Method: GET
